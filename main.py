@@ -10,7 +10,7 @@ import os
 # makes the cooking impossible to benefit from.
 LINE = (
     "Sorry I'm late — Mum rang at 8:04 to ask if I'd eaten, heard "
-    "'not yet,' and kept me on speaker while she cooked me breakfast "
+    "'not yet,' and kept me on speaker cooking me breakfast from "
     "800 km away."
 )
 
